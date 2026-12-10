@@ -1,0 +1,6 @@
+# Cloudflare Workers static assets require the base_path prefix in _headers patterns.
+/blog/travel/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/blog/travel/pagefind/*
+  Cache-Control: public, max-age=86400
