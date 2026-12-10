@@ -1,0 +1,197 @@
+{
+  "hub": "travel",
+  "generated": "2026-12-11",
+  "sources_scanned": [
+    "oriz-site/src/content/library (134)",
+    "oriz-site/content/blog (476)",
+    "personal-finance-encyclopedia/legacy (114)"
+  ],
+  "note": "Only items that belong to the travel hub are listed. All 30 old Puri series posts were rewritten and merged into two new posts. No library or legacy article belongs to travel; motor insurance goes to the banking hub.",
+  "counts": {
+    "migrated": 0,
+    "merged": 30,
+    "pending": 0
+  },
+  "items": [
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-1-departure-logistics.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-1-departure-logistics/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-2-train-vs-bus.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-2-train-vs-bus/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-3-arrival-puri.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-3-arrival-puri/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-4-entry-protocols.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-4-entry-protocols/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-5-temple-layout.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-5-temple-layout/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-6-ritual-calendar.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-6-ritual-calendar/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-7-pandas-touts.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-7-pandas-touts/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-8-mahaprasad.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-8-mahaprasad/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-9-weather-survival.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-9-weather-survival/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-10-lockers-security.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-10-lockers-security/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-11-cash-budget.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-11-cash-budget/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-12-dress-code.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-12-dress-code/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-13-gundicha-temple.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-13-gundicha-temple/",
+      "new_slug": "puri-beyond-jagannath-temple-beaches-heritage-food",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-14-lokanath-temple.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-14-lokanath-temple/",
+      "new_slug": "puri-beyond-jagannath-temple-beaches-heritage-food",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-15-sudarshan-museum.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-15-sudarshan-museum/",
+      "new_slug": "puri-beyond-jagannath-temple-beaches-heritage-food",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-16-narendra-tank.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-16-narendra-tank/",
+      "new_slug": "puri-beyond-jagannath-temple-beaches-heritage-food",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-17-raghurajpur.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-17-raghurajpur/",
+      "new_slug": "puri-beyond-jagannath-temple-beaches-heritage-food",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-18-puri-beach.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-18-puri-beach/",
+      "new_slug": "puri-beyond-jagannath-temple-beaches-heritage-food",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-19-health-first-aid.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-19-health-first-aid/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-20-return-journey.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-20-return-journey/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-21-complete-itinerary.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-21-complete-itinerary/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-22-jagannath-philosophy.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-22-jagannath-philosophy/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-23-rath-yatra.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-23-rath-yatra/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-24-temple-mysteries.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-24-temple-mysteries/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-25-temple-kitchen.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-25-temple-kitchen/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-26-puri-local-food.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-26-puri-local-food/",
+      "new_slug": "puri-beyond-jagannath-temple-beaches-heritage-food",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-27-safety-scams.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-27-safety-scams/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-28-spiritual-significance.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-28-spiritual-significance/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-29-accommodation.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-29-accommodation/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/puri-travel-guide-bhubaneswar/part-30-final-word.mdx",
+      "old_url_guess": "https://oriz.in/blog/puri-travel-guide-bhubaneswar/part-30-final-word/",
+      "new_slug": "puri-jagannath-temple-travel-guide",
+      "status": "merged"
+    }
+  ]
+}
