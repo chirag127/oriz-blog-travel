@@ -1,0 +1,188 @@
+---
+title: "Phones Abroad for Indian Travellers (2026): International Roaming Packs vs Travel eSIMs vs Local SIMs, and Getting Bank OTPs"
+description: "How Indians stay connected abroad without bill shock: comparing Indian roaming packs with travel eSIMs and local SIMs, checking eSIM support on your phone, keeping your Indian number alive for bank OTPs and UPI, Wi-Fi calling abroad, data-saving settings and safety tips."
+slug: "travel-esim-roaming-bank-otp-abroad-india"
+hub: "travel"
+category: "international"
+subcategory: "phones-and-connectivity"
+tags: ["international-roaming", "travel-esim", "local-sim", "bank-otp-abroad", "wifi-calling", "international-travel", "phones"]
+type: "supporting"
+tldr: "Most Indian travellers do best with two lines: keep the Indian SIM active (on a small roaming pack or roaming with data off) so bank OTP SMS messages arrive, and use a travel eSIM or a local SIM for cheap data. Indian roaming packs are simplest for short trips and calls home; eSIMs are usually cheaper per GB for data; local SIMs win on long stays. Check that your phone supports eSIM and is carrier-unlocked before you fly, turn off data roaming on the Indian line, and set up app-based authentication and UPI International rules in your bank app while still in India."
+author: "Chirag Singhal"
+published: "2026-12-11"
+updated: "2026-12-11"
+sources:
+  - "https://dot.gov.in/"
+  - "https://www.trai.gov.in/"
+  - "https://www.rbi.org.in/"
+  - "https://www.npci.org.in/"
+  - "https://cybercrime.gov.in/"
+ymyl: false
+sensitive: false
+lastChecked: "2026-12-11"
+---
+
+<Callout type="info" title="Source check">
+Roaming packs, eSIM plans and bank authentication methods change often and differ by provider. This guide gives a method for choosing, not a price list. Check your operator's current international roaming page, your bank's app for authentication options, and the eSIM provider's coverage list before you travel. Rupee figures are illustrative. Last checked on 2026-12-11 by Chirag Singhal.
+</Callout>
+
+Phones are now how we navigate, translate, pay, book and call home. Yet many Indians still come back from a trip to a roaming bill they did not expect, or get stuck abroad unable to receive a bank OTP. A few minutes of setup before you fly fixes both.
+
+This guide is part of our [international travel pillar](/blog/international-travel-from-india-complete-guide/).
+
+---
+
+## 1. Your three options
+
+| Option | How it works | Best for | Watch out for |
+| :--- | :--- | :--- | :--- |
+| **Indian roaming pack** | Your Indian SIM works abroad on a partner network after you buy a pack | Short trips; people who need calls and SMS on their Indian number | Higher cost per GB; check which countries the pack covers |
+| **Travel eSIM** | A digital SIM for data in one country or a region, bought online | Data on trips of a few days to a few weeks | Usually data only; phone must support eSIM and be unlocked |
+| **Local SIM or eSIM** | Bought in the destination with your passport | Long stays; heavy data; local calls | Registration rules; time to buy at arrival |
+
+```mermaid
+flowchart TD
+    A[Trip abroad] --> B{Phone supports eSIM and is unlocked?}
+    B -->|Yes| C{Trip under about 3 weeks?}
+    B -->|No| D[Indian roaming pack or a local physical SIM]
+    C -->|Yes| E[Travel eSIM for data + Indian SIM for OTP]
+    C -->|No| F[Local SIM or eSIM + Indian SIM for OTP]
+    E --> G[Turn off data roaming on the Indian line]
+    F --> G
+```
+
+---
+
+## 2. Indian roaming packs
+
+Indian operators sell international roaming packs by country group and duration, from one day to a month or a year. Packs usually include some data, incoming and outgoing call minutes and SMS.
+
+Before you buy:
+
+1. **Check the country list** for your destination, including transit countries.
+2. **Check what happens after the data ends** (speed cut or charges).
+3. **Check incoming call charges.** Some packs include incoming calls; without a pack, incoming calls abroad can be charged.
+4. **Activate before you fly** and keep the confirmation SMS.
+5. **Postpaid vs prepaid:** prepaid packs limit bill shock; postpaid users should set a roaming spend limit if the operator allows it.
+
+Without any pack, roaming rates per MB, per minute and per SMS can be very high. Never travel with data roaming on and no pack.
+
+---
+
+## 3. Travel eSIMs
+
+A travel eSIM is a downloadable SIM profile you install by scanning a QR code or through an app.
+
+| Check | Why |
+| :--- | :--- |
+| Your phone supports eSIM | Most recent flagship and many mid-range phones do; check Settings |
+| Your phone is carrier-unlocked | Phones locked to an operator cannot use other SIMs |
+| Plan covers your countries | Single-country plans are cheaper; regional plans help multi-country trips |
+| Data amount and validity | Pick slightly more than you think you need |
+| Network partner | Check which local network it uses and its coverage |
+| Hotspot allowed | Some plans block tethering |
+| Install before you fly | Set it to activate on arrival |
+
+Most travel eSIMs are **data only**. You can still call through WhatsApp, FaceTime or other apps.
+
+<Chart
+  type="bar"
+  title="Illustrative data cost for a 7-day trip with 10 GB (Rs)"
+  xKey="option"
+  series={[{ key: "cost", label: "Cost (Rs)" }]}
+  data={[
+    { option: "No pack, pay-as-you-go roaming", cost: 25000 },
+    { option: "Indian roaming pack (7 to 10 days)", cost: 1800 },
+    { option: "Travel eSIM (10 GB)", cost: 1300 },
+    { option: "Local SIM (10 GB)", cost: 900 }
+  ]}
+  note="Illustrative only. Real prices vary by country, operator and plan. The first bar shows why travelling with data roaming on and no pack is risky."
+/>
+
+---
+
+## 4. Keeping bank OTPs and UPI working
+
+Many Indian banks still send one-time passwords (OTPs) by SMS to your registered mobile number. Abroad, that means your Indian SIM must be able to receive SMS.
+
+### 4.1 Before you leave India
+
+1. **Keep the Indian SIM in the phone** (dual-SIM: physical Indian SIM plus travel eSIM).
+2. **Turn off data roaming** on the Indian line, but keep the line on so SMS arrives. Many networks deliver SMS while roaming without a pack; some charge for incoming SMS, so check.
+3. **Set up app-based authentication** where your bank offers it (for example in-app approval or a soft token), so you are less dependent on SMS.
+4. **Enable international usage** on your debit and credit cards in the bank app, and set limits.
+5. **Activate UPI International** if your bank supports it for the countries you will visit. See [UPI International, Forex Cards, ATMs and Travel Money Abroad](/blog/upi-international-forex-atm-travel-money-abroad-india/).
+6. **Save your bank's international helpline** (not the toll-free number, which often does not work from abroad).
+
+### 4.2 If OTPs stop arriving
+
+- Restart the phone and check that the Indian line is on and roaming is allowed for voice and SMS.
+- Try manual network selection to another partner network.
+- Use the bank app's in-app approval if available.
+- Call your bank's international number to raise a temporary limit or alternative.
+
+---
+
+## 5. Calls home: cheapest options
+
+| Method | Cost | Notes |
+| :--- | :--- | :--- |
+| App calls over Wi-Fi or eSIM data | Data only | Works for most calls to family |
+| Wi-Fi calling on your Indian number | Depends on operator | Some Indian operators support Wi-Fi calling abroad on certain plans; check before you travel |
+| Roaming pack minutes | Included in pack | Useful for calls to Indian landlines and services |
+| Local SIM calls | Local rates | Best for calls within the destination |
+
+---
+
+## 6. Data-saving settings
+
+- Download **offline maps** for each city before you go.
+- Turn off **automatic app updates and photo backups** on mobile data.
+- Use a **translation app with offline language packs**.
+- Set streaming apps to **low data mode**.
+- Check data usage per day in phone settings.
+
+---
+
+## 7. Safety and security
+
+- **Avoid sensitive banking on public Wi-Fi.** Use your mobile data or a trusted network.
+- **Do not share OTPs** with anyone, including people claiming to be from your bank or airline.
+- **Beware of SIM swap fraud.** If your Indian SIM suddenly loses signal for a long time at home or abroad and you get no explanation, call your operator and bank.
+- **Keep a printed list** of key numbers in case your phone is lost.
+- **Lost phone:** block the Indian SIM through your operator and report the device on the government's CEIR system (Sanchar Saathi) to block it. Report fraud at **cybercrime.gov.in** or **1930**.
+
+---
+
+## 8. India vs the world: roaming
+
+| Topic | India | European Union | United States | Gulf countries |
+| :--- | :--- | :--- | :--- | :--- |
+| Roaming within the region | Mostly paid packs abroad | "Roam like at home" within the EU | Domestic plans cover all states; travel passes abroad | Paid packs |
+| eSIM adoption | Growing | High | High | High |
+| SIM registration for visitors | Passport, visa and photo for an Indian SIM | Varies; often passport | Usually easy | Passport, sometimes biometrics |
+
+---
+
+## 9. Frequently asked questions
+
+### Will my Indian number receive SMS abroad if I turn off data roaming?
+Usually yes, as long as the line is on and roaming is allowed for voice and SMS. Turning off data roaming only stops mobile data on that line. Some operators charge for incoming SMS without a pack; check your plan.
+
+### Can I use a travel eSIM and my Indian SIM at the same time?
+Yes, on dual-SIM phones. Set the eSIM for data and keep the Indian SIM for calls and SMS.
+
+### Are roaming packs worth it for a 3-day trip?
+Often yes, for simplicity, especially if you need to take calls on your Indian number. For longer trips with heavy data use, an eSIM is usually cheaper.
+
+### What if my phone does not support eSIM?
+Buy a local physical SIM on arrival, or a physical travel SIM before you leave, and keep your Indian SIM in the second slot if your phone has one.
+
+---
+
+## Related guides
+
+- Pillar: [International Travel from India](/blog/international-travel-from-india-complete-guide/)
+- [UPI International, Forex Cards, ATMs and Travel Money Abroad](/blog/upi-international-forex-atm-travel-money-abroad-india/)
+- [US B1/B2 and UK Visitor Visas from India](/blog/us-uk-visitor-visa-from-india-fees-interview-guide/)
+- [Power Bank Rules on Flights and a Smart Packing List](/blog/power-bank-flight-rules-packing-list-india/)
