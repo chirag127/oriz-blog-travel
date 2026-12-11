@@ -13,7 +13,7 @@ The travel hub covers travel, vehicles, driving and things to do. India first, w
 
 ## Layout
 
-- Repository `chirag127/oriz-blog-travel`, a submodule at `hubs/oriz-blog-travel` in the blog umbrella `chirag127/oriz-guides`, which is the `guides/` submodule of the top umbrella `chirag127/oriz` (moved there 2026-12-11). Shared blog assets (`/blog/` index, RSS, redirects, cross-hub checks, taxonomy rules, new-hub template) live in `oriz-guides`. The hub has no relative paths to sibling repos.
+- Repository `chirag127/oriz-blog-travel`, a submodule at `hubs/oriz-blog-travel` in the blog umbrella `chirag127/oriz-guides`, which is the `guides/` submodule of the top umbrella `chirag127/oriz-root` (moved there 2026-12-11). Shared blog assets (`/blog/` index, RSS, redirects, cross-hub checks, taxonomy rules, new-hub template) live in `oriz-guides`. The hub has no relative paths to sibling repos.
 - Posts: `content/<category>/<subcategory>/<slug>.mdx`. Post URLs are flat: `/blog/<slug>/`, from frontmatter `slug`.
 - Migration record: `migration.json` at the repo root.
 - Site shell: Next.js 16 static export, `basePath: '/blog/travel'`, served by the assets-only Worker `oriz-blog-travel` (`wrangler.jsonc`, `assets.base_path: '/blog/travel'`, no main script).
