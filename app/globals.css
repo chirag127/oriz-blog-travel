@@ -1,6 +1,12 @@
 @import "tailwindcss";
 @import "@chirag127/layout/theme.css";
 
+/* Kit layout 0.2.0: md:not-sr-only resets white-space to normal, so a long search label wraps to two lines.
+   Keep it on one line (truncate still adds the ellipsis). Remove once the kit fixes it. */
+header [data-slot="search-label"] {
+  white-space: nowrap;
+}
+
 /* Long-form post text. Plain CSS on the theme tokens, so light and dark both work. */
 .post-body {
   font-size: 1.0625rem;

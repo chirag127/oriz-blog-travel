@@ -50,7 +50,7 @@ export function BlogShell({ nav, footerCategories, children }: BlogShellProps) {
       currentPath={pathname}
       linkComponent={Link}
       contentWidth="full"
-      search={{ loadPagefind, placeholder: 'Search travel guides...', label: 'Search travel guides' }}
+      search={{ loadPagefind, placeholder: 'Search travel guides...', label: 'Search guides' }}
       footer={{
         brandName: SITE.name,
         tagline: SITE.description,
